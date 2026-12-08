@@ -1,8 +1,8 @@
 {
   "name": "authora",
-  "displayName": "Authora — 2FA Authenticator",
-  "description": "Password-protected two-factor authenticator (TOTP/HOTP/Steam) in your VS Code sidebar. Encrypted vault, no cloud, no telemetry.",
-  "version": "0.2.0",
+  "displayName": "Authora — 2FA Authenticator (Deprecated)",
+  "description": "DEPRECATED: no longer supported. Password-protected two-factor authenticator (TOTP/HOTP/Steam) in your VS Code sidebar. Encrypted vault, no cloud, no telemetry.",
+  "version": "0.2.1",
   "publisher": "NiravPatel15",
   "license": "MIT",
   "engines": {

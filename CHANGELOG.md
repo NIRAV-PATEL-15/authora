@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 — 2026-12-08
+- **Authora is deprecated and no longer supported.** There will be no more updates, bug fixes or security fixes.
+  A one-time notice explains how to move your accounts to another authenticator app with **Show QR**.
+
 ## 0.2.0 — 2026-11-26
 - **New: quick-unlock PIN.** Set a 6-digit PIN and unlock Authora by typing it. It unlocks on the 6th digit, with no Enter.
   - It's offered when you create a vault. Existing users see a one-time "New" pop-up, and can set it up any time in ⋯ → Security

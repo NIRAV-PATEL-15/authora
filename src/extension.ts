@@ -172,7 +172,25 @@ export async function activate(ctx: vscode.ExtensionContext) {
   });
 
   await s.tryRememberedUnlock();
+  void showDeprecationNotice(ctx);
   return { session: s }; // used by integration tests
 }
 
 export function deactivate() {}
+
+const DEPRECATION_KEY = "authora.deprecationNoticeShown";
+const MIGRATION_URL = "https://github.com/NIRAV-PATEL-15/authora#moving-your-accounts-out";
+
+// Shown once per user: Authora is no longer maintained.
+async function showDeprecationNotice(ctx: vscode.ExtensionContext) {
+  if (ctx.globalState.get<boolean>(DEPRECATION_KEY)) return;
+  await ctx.globalState.update(DEPRECATION_KEY, true);
+  const how = "How to move my accounts";
+  const pick = await vscode.window.showWarningMessage(
+    "Authora is deprecated and no longer supported. There will be no more updates or security fixes. " +
+      "Please move your accounts to another authenticator app using Show QR on each account.",
+    how,
+    "OK",
+  );
+  if (pick === how) void vscode.env.openExternal(vscode.Uri.parse(MIGRATION_URL));
+}

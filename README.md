@@ -1,5 +1,19 @@
 # Authora — 2FA Authenticator for VS Code
 
+> [!WARNING]
+> **Authora is deprecated and no longer supported.** There will be no more updates, bug fixes or security fixes.
+> Please move your accounts to another authenticator app (see [Moving your accounts out](#moving-your-accounts-out)).
+> The extension keeps working for now, but it will not be fixed if a future VS Code update breaks it.
+
+## Moving your accounts out
+1. Open Authora and unlock your vault.
+2. For each account, click **Show QR** and scan the code with your new authenticator app
+   (for example Google Authenticator, Microsoft Authenticator, Aegis or 2FAS).
+3. Check that the new app shows the same codes, then uninstall Authora.
+
+Keep your Authora vault, or an encrypted backup (**Authora: Export Encrypted Backup…**),
+until every account works in the new app.
+
 A password-protected two-factor authenticator (TOTP/HOTP) in your VS Code sidebar.
 Your codes are one click away, and your secrets are encrypted and never leave your machine.
 No account, no cloud, no telemetry.
